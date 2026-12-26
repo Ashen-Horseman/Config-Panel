@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+.env
+panel.db
+panel.db-*
+notify.json
+wg_clients.json
+cisco_users.json
+*.log
